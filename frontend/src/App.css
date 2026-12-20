@@ -1,0 +1,180 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  overflow-x: hidden;
+}
+
+/* HEADER */
+header {
+  background-color: darkred;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo img {
+  width: 75px;
+  height: 75px;
+  object-fit: contain;
+}
+
+header nav {
+  display: flex;
+  gap: 30px;
+}
+
+header nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+header nav a:hover {
+  color: yellow;
+}
+
+/* HERO SECTION */
+.hero {
+  position: relative;
+  height: 520px;
+  overflow: hidden;
+}
+
+.hero > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 8%;
+  transform: translateY(-50%);
+  background: white;
+  padding: 30px;
+  width: 350px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.hero-text h1 {
+  color: darkred;
+  margin-bottom: 15px;
+}
+
+.hero-text a {
+  display: inline-block;
+  margin-top: 15px;
+  background: darkred;
+  color: white;
+  padding: 12px 20px;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+/* MENU SECTION */
+.menu-page {
+  padding: 60px 30px;
+  text-align: center;
+  background-color: #fff8e7;
+}
+
+.menu-page h1 {
+  color: darkred;
+  margin-bottom: 35px;
+}
+
+.food-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.food-card {
+  width: 280px;
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.food-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+}
+
+.food-card h2 {
+  color: darkred;
+  margin: 15px 0;
+}
+
+.food-card p {
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.food-card button {
+  background: darkred;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.food-card button:hover {
+  background: #a00000;
+}
+
+/* MOBILE LAYOUT */
+@media (max-width: 700px) {
+  header {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  header nav {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero-text {
+    left: 5%;
+    width: 90%;
+  }
+}
+.payment-result {
+  max-width: 600px;
+  margin: 80px auto;
+  padding: 30px;
+  text-align: center;
+  border-radius: 12px;
+  background: #fff;
+  color: #222;
+}
+
+.payment-result button {
+  margin: 10px;
+  padding: 12px 20px;
+  background: #8b0000;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}

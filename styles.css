@@ -1,0 +1,150 @@
+.fit-picture {
+  width:100%;
+  height:50%;
+  object-fit: cover;
+  
+}
+
+.body {
+    min-height: 50vh;
+    display: flex;
+    flex-direction: column;
+}
+nav {
+    background-color: darkred;
+    color: white;
+}
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center; 
+    padding: 50px;
+}
+
+ul {
+    display: flex;
+    gap: 45px;
+}
+.nav-links-index a {
+    color: rgb(5, 0, 0);
+    text-decoration: none;
+    font-size: 18px;
+    }
+.nav-links-index a:hover {
+    
+    background-color: rgb(238, 228, 230);
+    width: 150px;
+    height: 40px;
+    border-radius: 50px;
+}  
+
+
+.intro img{
+    gap: 25px;
+    height: 50%;
+    width: 10%;
+}
+.intro {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.nav-links a {
+    color: rgb(5, 0, 0);
+    text-decoration: none;
+    font-size: 18px;
+    }
+ .nav-links a:hover {
+    
+    background-color: rgb(238, 228, 230);
+    width: 150px;
+    height: 40px;
+    border-radius: 8px;
+}  
+#one {
+    margin-left: 200px;
+    background-color: rgb(238, 228, 230);
+    width: 150px;
+    height: 40px;
+    border-radius: 8px;
+    padding: 10px;
+
+}
+#two {
+    background-color: rgb(236, 225, 16);
+    width: 150px;
+    height: 40px;
+    border-radius: 8px;
+}
+
+.poster {
+    position: relative
+}
+.poster-text {
+    position: absolute;
+    top: 30%;
+    left: 10%;
+    background-color: white;
+    width: 350px;
+    padding: 30px;
+     border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+
+    text-align: center;
+
+}
+.poster img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.menu-burger {
+    position: absolute;
+    top: 30%;
+    left: 59%;
+
+   
+    width: 400px;
+    padding: 30px;}
+
+
+
+
+.menu-text {
+    position: absolute;
+    top: 15%;
+    left: 70%;
+    background-color: white;
+    width: auto;
+    height: auto;
+    padding: 20px;
+     border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+
+    text-align: center;
+
+}   
+ 
+.main-texts button:hover {
+    color: rgb(231, 224, 224);
+    background-color: rgb(255, 249, 249);
+    text-decoration: none;
+    top: 30%;
+    left: 70%;
+}
+.main-texts button{
+    position: absolute;
+    width: auto;
+    height: auto;
+    color: rgb(231, 224, 224);
+    background-color: rgb(255, 249, 249);
+    text-decoration: none;
+     border-radius: 15px;
+    top: 30%;
+    left: 70%;
+}
+  
+  
+
+
+
